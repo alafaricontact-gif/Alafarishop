@@ -1495,8 +1495,8 @@ form.addEventListener('submit', function(event) {
     ];
     if (two) message.push('', '🧸 الطقم الثاني:', getSetDetails(2));
     message.push('', '👤 الاسم: ' + name, '📱 الهاتف: ' + phone,
-        '🏙️ المدينة: ' + city, '📍 العنوان: ' + address,
-        '🔖 رقم الطلب: ' + data.id);
+        '🏙️ المدينة: ' + city, '📍 العنوان: ' + address
+        );
     const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
         encodeURIComponent(message.join('\n'));
     setBusy(true);
